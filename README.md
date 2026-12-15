@@ -30,7 +30,11 @@ Building web apps, shops and tools. Seeking a PFE / Data internship from April 2
 
 ## Skills
 
-`Java` `Python` `PHP` `JavaScript` `Laravel` `React` `SQL` `MySQL` `Oracle` `Networks` `UML` `Git`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/skills-light.svg">
+  <img alt="Skills" src="assets/skills-dark.svg" width="100%">
+</picture>
 
 ## Projects
 
